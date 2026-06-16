@@ -1,0 +1,8 @@
+# Local clone used for ET session (separate repository)
+mirandaTurner/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
