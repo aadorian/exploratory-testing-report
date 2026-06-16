@@ -1,0 +1,85 @@
+---
+name: ET finding from session
+description: Log a defect or finding discovered during an exploratory testing session
+title: "[ET Finding]: "
+labels:
+  - et-finding
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template to file a defect or follow-up item from an ET session report.
+        Link to the full session report if available.
+
+  - type: input
+    id: session-title
+    attributes:
+      label: Session title
+      placeholder: User Login — Email/Password Authentication
+    validations:
+      required: true
+
+  - type: input
+    id: session-date
+    attributes:
+      label: Session date
+      placeholder: DD/MM/YYYY
+    validations:
+      required: true
+
+  - type: input
+    id: product
+    attributes:
+      label: Product or feature under test
+      placeholder: My App — checkout flow
+    validations:
+      required: true
+
+  - type: textarea
+    id: finding
+    attributes:
+      label: Finding summary
+      description: Short description of the issue (what broke, where, under what conditions)
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        | Step | Action Taken | Expected Result | Actual Result |
+        | 1 | ... | ... | ... |
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Critical — blocks release or core flow
+        - High — major feature broken
+        - Medium — workaround exists
+        - Low — cosmetic or minor
+        - Suggestion — usability or enhancement
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Test environment
+      placeholder: Chrome 125, Windows 11, staging build 2.4.1
+
+  - type: input
+    id: report-link
+    attributes:
+      label: Link to full ET session report
+      placeholder: https://... or path to report file in repo
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional notes
+      description: Follow-up areas to explore, related risks, or screenshots

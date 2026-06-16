@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions & discussions
+    url: https://github.com/aadorian/exploratory-testing-report/issues/new/choose
+    about: Ask questions or discuss improvements before opening a detailed issue
